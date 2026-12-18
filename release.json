@@ -1,32 +1,32 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "base": "https://orkmeter.com/releases/cursor/",
-  "commit": "0d01e4ee84deef7b7f729fea834ad73c14b23652",
+  "commit": "2b2d915e37d6b25ea2f28e15aae130e19d44ca57",
   "assets": {
     "darwin-amd64": {
       "file": "ork-meter-cursor-runtime-darwin-amd64",
-      "sha256": "acc3ac26ab607dc9b44ec30577ce8a6f521cea2ac697a16e0e562620a0a0e72d",
-      "size": 15573344
+      "sha256": "e00fcf54e1aa46d4cd49d9d567fdd1c66dd9cdafae77cf30a6b33be2da5ffbbd",
+      "size": 15702256
     },
     "darwin-arm64": {
       "file": "ork-meter-cursor-runtime-darwin-arm64",
-      "sha256": "14e8508dfeab17452fb562b8bf16c50cb7e7db9f7cd087885d75a79f6ec88414",
-      "size": 14756818
+      "sha256": "41e644943c7bbbffe07114d8402952de739b45bbc9c9137342b149e863e28be9",
+      "size": 14874370
     },
     "linux-amd64": {
       "file": "ork-meter-cursor-runtime-linux-amd64",
-      "sha256": "3ec497dc8dfc1de7a593a8e5f959e06801d0382c94fb162038123bf50843b078",
-      "size": 15823008
+      "sha256": "8be7be343474753294660d69c93a468cf8e71bc30742ed5f692bb8cec5ec3d98",
+      "size": 15949984
     },
     "linux-arm64": {
       "file": "ork-meter-cursor-runtime-linux-arm64",
-      "sha256": "bda12ee4d35b47aa5d865270e3e8399912731aa92c036362cf97044afcf15f0d",
-      "size": 14942368
+      "sha256": "ef6d8f715265a6728dd084a263d9c3a709d04fd5ba7a55dad60fa49332af2a23",
+      "size": 15007904
     },
     "windows-amd64": {
       "file": "ork-meter-cursor-runtime-windows-amd64.exe",
-      "sha256": "20f8475769d43674f643f8b72682aa3eb887bee2fc9d56da117cc18d76445fea",
-      "size": 15632896
+      "sha256": "5bcb03f10a7bf79c827160a05d67b7457ae9a77c8e721fbc5100e984c5a82f4a",
+      "size": 15763456
     }
   }
 }
